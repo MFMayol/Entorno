@@ -3,7 +3,10 @@ class prueba2:
             pass
 
     def run(self):
-        print("Hola Mundo")
+        print("Hola Mundo loco")
+
+    def run2(self):
+        print("Hola Mundo CRUEL")
 
 
 if __name__ == '__main__':
